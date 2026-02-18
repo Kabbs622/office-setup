@@ -3,7 +3,10 @@
 ## Desk & Furniture
 - [ ] Secretlab Magnus Pro XL (70" x 31.5") — standing desk, magnetic surface
 - [ ] Secretlab monitor arms (quantity? single or dual?)
-- [ ] Secretlab desk risers — DOES NOT OWN YET, will buy
+- [x] Secretlab desk risers x2 — OWNS TWO, each 34.2" x 11.6" x 6.1", 154 lb capacity
+  - Two risers fit side by side across the XL desk width
+  - Clamp to back of desk, span cable tray opening, hinged cover still accessible
+  - Can mount monitor arms ON the risers
 - [ ] Gaming chair (brand?)
 - [ ] Wooden chair (currently clothes storage — relocate)
 - [ ] Small Craftsman tool chest with wood butcher block top — in hallway transition
